@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the sleepy owl barista picture to the make.fun output directory."""
+"""Write the sleepy owl barista picture to the make.fun output directory.
+
+The PNG ships beside this file; copying (not re-encoding) keeps the
+crooked latte heart exactly as drawn and under the 1 MiB gate.
+"""
 import os
 import shutil
 import sys
